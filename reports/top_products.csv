@@ -1,0 +1,6 @@
+product,total_revenue,total_units,total_orders,avg_unit_price
+Laptop,2609750.0,52,7,55000.0
+Monitor,435000.0,40,10,12000.0
+Desk Chair,381200.0,50,10,8000.0
+Mouse,33760.0,44,9,800.0
+Notebook,9030.0,82,13,120.0

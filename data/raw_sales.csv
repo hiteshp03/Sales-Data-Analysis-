@@ -1,0 +1,54 @@
+order_id,order_date,product,category,unit_price,quantity,discount_pct,city,salesperson
+ORD100,2024-01-01,Notebook,Stationery,120.0,7.0,5.0,Delhi,Amit
+ORD101,2024-01-08,Monitor,Electronics,12000.0,8.0,15.0,Delhi,Sneha
+ORD102,2024-01-15,Desk Chair,Furniture,8000.0,3.0,0.0,Delhi,Pooja
+ORD103,2024-01-22,Monitor,electronics,12000.0,,10.0,Pune,Pooja
+ORD104,2024-01-29,Monitor,ELECTRONICS,12000.0,4.0,15.0,Bengaluru,Pooja
+ORD105,2024-02-05,Mouse,Electronics,800.0,2.0,15.0,,Ravi
+ORD106,2024-02-12,Desk Chair,Furniture,8000.0,8.0,5.0,Pune,Pooja
+ORD107,2024-02-19,Desk Chair,Furniture,8000.0,4.0,,Mumbai,Ravi
+ORD108,2024-02-26,Desk Chair,Furniture,8000.0,2.0,10.0,Pune,Sneha
+ORD109,2024-03-04,Monitor,Electronics,12000.0,6.0,0.0,Mumbai,Ravi
+ORD110,2024-03-11,Notebook,Stationery,120.0,6.0,10.0,Mumbai,Sneha
+ORD111,2024-03-18,Desk Chair,Furniture,8000.0,4.0,0.0,Pune,Pooja
+ORD112,2024-03-25,Monitor,ELECTRONICS,12000.0,,10.0,Bengaluru,Pooja
+ORD113,2024-04-01,Mouse,Electronics,800.0,2.0,5.0,Bengaluru,Sneha
+ORD114,2024-04-08,Notebook,STATIONERY,120.0,2.0,10.0,Bengaluru,Amit
+ORD115,2024-04-15,Mouse,Electronics,800.0,-1.0,0.0,Bengaluru,Sneha
+ORD116,2024-04-22,Notebook,Stationery,120.0,8.0,0.0,Bengaluru,Amit
+ORD117,2024-04-29,Monitor,Electronics,12000.0,7.0,5.0,Pune,Ravi
+ORD118,2024-05-06,Laptop,ELECTRONICS,55000.0,9.0,10.0,Pune,Ravi
+ORD119,2024-05-13,Notebook,Stationery,120.0,8.0,10.0,Delhi,Ravi
+ORD120,2024-05-20,Mouse,Electronics,800.0,5.0,,Bengaluru,Pooja
+ORD121,2024-05-27,Monitor,ELECTRONICS,12000.0,2.0,10.0,Pune,Ravi
+ORD122,2024-06-03,Notebook,Stationery,120.0,5.0,10.0,Delhi,Amit
+ORD123,2024-06-10,Laptop,Electronics,55000.0,8.0,0.0,Bengaluru,Ravi
+ORD124,2024-06-17,Laptop,Electronics,55000.0,9.0,10.0,Mumbai,Sneha
+ORD125,2024-06-24,Desk Chair,furniture,8000.0,9.0,10.0,Delhi,Sneha
+ORD126,2024-07-01,Desk Chair,Furniture,8000.0,1.0,5.0,Pune,Pooja
+ORD127,2024-07-08,Mouse,Electronics,800.0,9.0,5.0,Mumbai,Sneha
+ORD128,2024-07-15,Notebook,Stationery,120.0,7.0,15.0,Mumbai,Amit
+ORD129,2024-07-22,Notebook,Stationery,120.0,9.0,0.0,Mumbai,Ravi
+ORD130,2024-07-29,Desk Chair,Furniture,8000.0,8.0,10.0,Delhi,Pooja
+ORD131,2024-08-05,Notebook,Stationery,120.0,1.0,10.0,Pune,Ravi
+ORD132,2024-08-12,Notebook,Stationery,120.0,8.0,15.0,Mumbai,Ravi
+ORD133,2024-08-19,Laptop,Electronics,55000.0,8.0,10.0,Bengaluru,Amit
+ORD134,2024-08-26,Desk Chair,furniture,8000.0,3.0,0.0,Mumbai,Sneha
+ORD135,2024-09-02,Monitor,Electronics,12000.0,1.0,,Mumbai,Sneha
+ORD136,2024-09-09,Desk Chair,Furniture,8000.0,8.0,0.0,Delhi,Ravi
+ORD137,2024-09-16,Monitor,ELECTRONICS,12000.0,3.0,15.0,Delhi,Pooja
+ORD138,2024-09-23,Laptop,Electronics,55000.0,3.0,15.0,Pune,Sneha
+ORD139,2024-09-30,Mouse,Electronics,800.0,1.0,5.0,Bengaluru,Pooja
+ORD140,2024-10-07,Notebook,Stationery,120.0,5.0,0.0,Delhi,Sneha
+ORD141,2024-10-14,Laptop,Electronics,55000.0,7.0,10.0,Mumbai,Pooja
+ORD142,2024-10-21,Notebook,STATIONERY,120.0,9.0,10.0,Pune,Amit
+ORD143,2024-10-28,Mouse,Electronics,800.0,7.0,0.0,Mumbai,Pooja
+ORD144,2024-11-04,Mouse,Electronics,800.0,9.0,10.0,Mumbai,Amit
+ORD145,2024-11-11,Laptop,Electronics,55000.0,8.0,10.0,Delhi,Amit
+ORD146,2024-11-18,Mouse,Electronics,800.0,2.0,0.0,Pune,Pooja
+ORD147,2024-11-25,Monitor,Electronics,12000.0,1.0,15.0,Bengaluru,Amit
+ORD148,2024-12-02,Mouse,Electronics,800.0,7.0,0.0,Bengaluru,Ravi
+ORD149,2024-12-09,Notebook,STATIONERY,120.0,7.0,15.0,Delhi,Amit
+ORD100,2024-01-01,Notebook,Stationery,120.0,7.0,5.0,Delhi,Amit
+ORD104,2024-01-29,Monitor,Electronics,12000.0,4.0,15.0,Bengaluru,Pooja
+ORD109,2024-03-04,Monitor,Electronics,12000.0,6.0,0.0,Mumbai,Ravi
